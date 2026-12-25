@@ -1,0 +1,54 @@
+name: pdf_invoice_maker
+description: Offline bilingual PDF scanner and invoice maker.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  pdf: ^3.11.0
+  printing: ^5.14.0
+  image_picker: ^1.1.0
+  image_cropper: ^14.1.0
+  image: ^4.5.0
+  sqflite: ^2.4.0
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  shared_preferences: ^2.5.0
+  share_plus: ^13.0.0
+  signature: any
+  intl: any
+  esc_pos_utils_plus: ^2.0.4
+  print_bluetooth_thermal: ^1.1.9
+  mobile_scanner: ^7.5.1
+  crypto: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: NotoSansArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-Regular.ttf
+        - asset: assets/fonts/NotoSansArabic-Bold.ttf
+          weight: 700
+    - family: NotoNastaliqUrdu
+      fonts:
+        - asset: assets/fonts/NotoNastaliqUrdu-Regular.ttf
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+  assets:
+    - assets/fonts/
