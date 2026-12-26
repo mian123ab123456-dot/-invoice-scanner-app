@@ -219,6 +219,9 @@ class InvoiceRenderer {
       picture.dispose();
       out.add((png: bytes!.buffer.asUint8List(), height: h));
     }
-    return out;
-  }
+    return out;}
+   String formatPaisa(int paisa) {
+    final rupees = paisa / 100;
+    return rupees.toStringAsFixed(2);
+   }
 }
