@@ -1,0 +1,27 @@
+import 'package:flutter/material.dart';
+import 'package:mobile_scanner/mobile_scanner.dart';
+
+/// Opens the camera and returns the first barcode, or null.
+Future<String?> scanBarcode(BuildContext context) => Navigator.of(context)
+    .push<String>(MaterialPageRoute(builder: (_) => const _ScanPage()));
+
+class _ScanPage extends StatefulWidget {
+  const _ScanPage();
+  @override
+  State<_ScanPage> createState() => _ScanPageState();
+}
+
+class _ScanPageState extends State<_ScanPage> {
+  bool _done = false;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        appBar: AppBar(),
+        body: MobileScanner(onDetect: (capture) {
+          final code = capture.barcodes.firstOrNull?.rawValue;
+          if (_done || code == null) return;
+          _done = true;
+          Navigator.of(context).pop(code);
+        }),
+      );
+}
