@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// A screen lock only: it does not encrypt the data.
 class PinService {
   String _hash(String pin, String salt) {
-    var bytes = utf8.encode('$salt:$pin');
+    List<int> bytes = utf8.encode('$salt:$pin');
     for (var i = 0; i < 10000; i++) {
       bytes = sha256.convert(bytes).bytes;
     }
