@@ -28,6 +28,8 @@ dependencies:
   print_bluetooth_thermal: ^1.1.9
   mobile_scanner: ^7.5.1
   crypto: ^3.0.0
+  permission_handler: any
+  file_selector: any
 
 dev_dependencies:
   flutter_test:
@@ -36,19 +38,19 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  fonts:
-    - family: NotoSansArabic
-      fonts:
-        - asset: assets/fonts/NotoSansArabic-Regular.ttf
-        - asset: assets/fonts/NotoSansArabic-Bold.ttf
-          weight: 700
-    - family: NotoNastaliqUrdu
-      fonts:
-        - asset: assets/fonts/NotoNastaliqUrdu-Regular.ttf
-    - family: Inter
-      fonts:
-        - asset: assets/fonts/Inter-Regular.ttf
-        - asset: assets/fonts/Inter-Bold.ttf
-          weight: 700
-  assets:
-    - assets/fonts/
+#  fonts:
+#    - family: NotoSansArabic
+#      fonts:
+#        - asset: assets/fonts/NotoSansArabic-Regular.ttf
+#        - asset: assets/fonts/NotoSansArabic-Bold.ttf
+#          weight: 700
+#    - family: NotoNastaliqUrdu
+#      fonts:
+#        - asset: assets/fonts/NotoNastaliqUrdu-Regular.ttf
+#    - family: Inter
+#      fonts:
+#        - asset: assets/fonts/Inter-Regular.ttf
+#        - asset: assets/fonts/Inter-Bold.ttf
+#          weight: 700
+#  assets:
+#    - assets/fonts/
